@@ -16,6 +16,7 @@ I design systems that survive production — and use AI to build them faster. My
 
 ### Open Source
 
+- **[Intlas](https://github.com/autosergach/intlas)** — Local MCP server for coding agents working on JavaScript and TypeScript projects. In one request, an agent can find the relevant project rule, its source, the first file to open, and how to verify a change.
 - **[archkit](https://github.com/autosergach/archkit)** — Clean Architecture project generator for TypeScript. `npx @autosergach/archkit create my-lib` → TS library with domain/application/ports and passing tests. [![npm](https://img.shields.io/npm/v/@autosergach/archkit.svg)](https://www.npmjs.com/package/@autosergach/archkit)
 - **[claude-md-templates](https://github.com/autosergach/claude-md-templates)** — Production-ready CLAUDE.md templates for React, NestJS, monorepos, and more
 - **[nestjs-mcp-server](https://github.com/autosergach/nestjs-mcp-server)** — MCP server starter built with NestJS and Clean Architecture
